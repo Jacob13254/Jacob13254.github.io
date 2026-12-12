@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jacob Fields</title>
-<meta name="claude:search" content="A one-page personal portfolio website for a student programmer and writer. Visitors read a short positioning statement, an About section, four portfolio projects with role, brief and result, and an email contact. Safety-yellow opening band with a drawn competition robot, white sections below.">
+<meta name="claude:search" content="A one-page personal portfolio website for a student programmer and writer. Visitors read a short positioning statement, an About section, four portfolio projects with role, brief and result, and an email contact. Safety-yellow opening band with a photo of the author's competition robot, white sections below.">
 <meta name="description" content="Jacob Fields, a programmer and writer from Cheyenne, Wyoming. Six years of competitive robotics code, a working web tool, and a beginner's guide to robotics.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,9 +63,10 @@ header.top a:focus-visible{outline-color:var(--bandink)}
 .btn.solid{background:var(--bandink);color:#fff}
 #landing a:focus-visible{outline-color:var(--bandink)}
 .where{margin:22px 0 0;font-size:16px}
-#landing svg{width:100%;height:auto;display:block}
-@media(max-width:760px){#landing .wrap{grid-template-columns:minmax(0,1fr)}#landing figure{order:-1;max-width:460px}}
-#landing figure{margin:0}
+#landing img{width:100%;height:auto;display:block;border:3px solid var(--bandink);border-radius:8px}
+#landing figcaption{margin-top:10px;font-size:15px}
+@media(max-width:760px){#landing .wrap{grid-template-columns:minmax(0,1fr)}#landing figure{order:-1;max-width:420px}}
+#landing figure{margin:0;max-width:460px;justify-self:center}
 </style>
 <section id="landing" aria-labelledby="name">
   <div class="wrap">
@@ -79,33 +80,8 @@ header.top a:focus-visible{outline-color:var(--bandink)}
       <p class="where">Programmer and writer in Cheyenne, Wyoming.</p>
     </div>
     <figure>
-      <svg viewBox="0 0 480 380" role="img" aria-labelledby="robotTitle robotDesc">
-        <title id="robotTitle">Drawing of a competition robot</title>
-        <desc id="robotDesc">A simple illustration of a four-wheeled FTC-style robot with a raised lift and claw, sitting on gray foam field tiles. Small lines of code float above it.</desc>
-        <g fill="none" stroke="#16181b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-          <path d="M20 330 L460 330 L420 370 L60 370 Z" fill="#9aa0a6"/>
-          <path d="M140 330 L120 370 M240 330 L240 370 M340 330 L360 370"/>
-          <rect x="110" y="250" width="250" height="62" rx="6" fill="#16181b"/>
-          <rect x="128" y="262" width="96" height="38" rx="3" fill="#f2c230"/>
-          <text x="176" y="287" font-family="Archivo,sans-serif" font-weight="800" font-size="17" fill="#16181b" stroke="none" text-anchor="middle">21618</text>
-          <circle cx="140" cy="316" r="22" fill="#ffffff"/><circle cx="140" cy="316" r="8" fill="#16181b"/>
-          <circle cx="330" cy="316" r="22" fill="#ffffff"/><circle cx="330" cy="316" r="8" fill="#16181b"/>
-          <rect x="262" y="120" width="22" height="132" fill="#ffffff"/>
-          <rect x="292" y="150" width="22" height="102" fill="#ffffff"/>
-          <path d="M273 140 L273 236 M303 168 L303 236" stroke-width="2"/>
-          <rect x="250" y="96" width="78" height="26" rx="3" fill="#16181b"/>
-          <path d="M260 96 L246 62 L262 54 M318 96 L332 62 L316 54" stroke-width="5"/>
-          <rect x="236" y="34" width="106" height="22" rx="4" fill="#e04b2d"/>
-          <rect x="150" y="214" width="60" height="36" rx="3" fill="#ffffff"/>
-          <circle cx="166" cy="232" r="5" fill="#2bb24c"/><circle cx="184" cy="232" r="5" fill="#16181b"/>
-        </g>
-        <g font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#16181b">
-          <text x="24" y="70">lift.setPower(0.8);</text>
-          <text x="24" y="100">if (claw.isOpen())</text>
-          <text x="44" y="126">claw.close();</text>
-          <text x="24" y="156">telemetry.update();</text>
-        </g>
-      </svg>
+      <img src="robot.jpg" width="844" height="900" alt="Circuit Breakers' competition robot, team number 21618, on a table in the pit at the Western Edge Premier Event. It has an aluminum frame, a chain-driven arm, a REV servo, and a cutout of Wyoming's bucking horse and rider on top. A Wyoming flag hangs behind it.">
+      <figcaption>Our robot in the pit at the Western Edge Premier Event.</figcaption>
     </figure>
   </div>
 </section>
