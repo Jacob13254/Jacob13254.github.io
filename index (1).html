@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jacob Fields</title>
+<meta name="claude:search" content="A one-page personal portfolio website for a student programmer and writer. Visitors read a short positioning statement, an About section, four portfolio projects with role, brief and result, and an email contact. Safety-yellow opening band with a photo of the author's competition robot, white sections below.">
+<meta name="description" content="Jacob Fields, a programmer and writer from Cheyenne, Wyoming. Six years of competitive robotics code, a working web tool, and a beginner's guide to robotics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#16181b,#ececea);--soft:light-dark(#4a4f57,#b9bdc4);--line:light-dark(#d9dbdf,#33373d);--link:light-dark(#1740b8,#9db8ff);--band:#f2c230;--bandink:#16181b;--alt:light-dark(#f4f4f1,#1d2024)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+h1,h2,h3{font-family:Archivo,Inter,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(32px,5vw,46px);font-weight:800}
+h3{font-size:24px;font-weight:700}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.skip{position:absolute;left:12px;top:-60px;background:var(--bandink);color:#fff;padding:10px 16px;z-index:10;border-radius:4px}
+.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<style>
+header.top{position:sticky;top:0;z-index:5;background:var(--band);color:var(--bandink);border-bottom:2px solid var(--bandink)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;min-height:60px}
+.brand{font:800 20px Archivo,sans-serif;color:var(--bandink);text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 6px;list-style:none;margin:0;padding:0}
+nav a{display:inline-block;padding:10px 12px;color:var(--bandink);font-weight:600;text-decoration:none;border-radius:4px}
+nav a:hover{text-decoration:underline}
+header.top a:focus-visible{outline-color:var(--bandink)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#landing">Jacob Fields</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<style>
+#landing{background:var(--band);color:var(--bandink);padding:56px 0 64px}
+#landing .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+#landing h1{font-size:clamp(44px,8vw,84px);font-weight:800;margin-bottom:.3em}
+.pos{font-size:clamp(20px,2.4vw,25px);line-height:1.4;max-width:30ch;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 20px;min-height:44px;font-weight:600;border:2px solid var(--bandink);border-radius:4px;color:var(--bandink);text-decoration:none}
+.btn.solid{background:var(--bandink);color:#fff}
+#landing a:focus-visible{outline-color:var(--bandink)}
+.where{margin:22px 0 0;font-size:16px}
+#landing img{width:100%;height:auto;display:block;border:3px solid var(--bandink);border-radius:8px}
+#landing figcaption{margin-top:10px;font-size:15px}
+@media(max-width:760px){#landing .wrap{grid-template-columns:minmax(0,1fr)}#landing figure{order:-1;max-width:420px}}
+#landing figure{margin:0;max-width:460px;justify-self:center}
+</style>
+<section id="landing" aria-labelledby="name">
+  <div class="wrap">
+    <div>
+      <h1 id="name">Jacob Fields</h1>
+      <p class="pos">I write code that has to work the first time, and I write guides that help beginners get there too.</p>
+      <div class="cta">
+        <a class="btn solid" href="#portfolio">See my work</a>
+        <a class="btn" href="#contact">How to reach me</a>
+      </div>
+      <p class="where">Programmer and writer in Cheyenne, Wyoming.</p>
+    </div>
+    <figure>
+      <img src="robot.jpg" width="844" height="900" alt="Circuit Breakers' competition robot, team number 21618, on a table in the pit at the Western Edge Premier Event. It has an aluminum frame, a chain-driven arm, a REV servo, and a cutout of Wyoming's bucking horse and rider on top. A Wyoming flag hangs behind it.">
+      <figcaption>Our robot in the pit at the Western Edge Premier Event.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px}
+#about p{max-width:66ch;margin:0 0 1em}
+.facts{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
+.facts li{padding:14px 0;border-bottom:1px solid var(--line)}
+.facts b{display:block;font:700 30px Archivo,sans-serif}
+.facts span{color:var(--soft);font-size:15px}
+@media(max-width:760px){#about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div>
+      <h2 id="about-h">About</h2>
+      <ul class="facts" aria-label="Quick facts">
+        <li><b>6 seasons</b><span>programming for FTC team 21618, Circuit Breakers</span></li>
+        <li><b>MIT, 2026</b><span>summer camp where Will and I built FLOW</span></li>
+        <li><b>Java now, TypeScript next</b><span>rebuilding FLOW in Next.js</span></li>
+      </ul>
+    </div>
+    <div>
+      <p>I'm Jacob Fields, and I live in Cheyenne, Wyoming. I started writing code because a robot needed it. In 2021 I joined Circuit Breakers, FTC team 21618, and for six seasons I wrote the Java that drove our robot in autonomous and driver-controlled matches. We took that robot to national and international competitions.</p>
+      <p>Most of what I know about programming I learned in the pit, with a broken lift, a match coming up, and about thirty minutes to figure out whether the problem was the code or the hardware. The team officially stopped in 2026, but the habits stayed. I test before I trust anything. I read the error before I touch the code. And I tell the people using it exactly what I changed.</p>
+      <p>In the summer of 2026 I went to an MIT summer camp, where my partner Will and I built FLOW, a free tool that turns an expense spreadsheet into charts and a short written read. Presenting it to MIT faculty and a sponsor taught me that a working tool is only half the job. The other half is getting someone else to understand why it matters.</p>
+      <p>That is also why I write. This year I took a writing class and started a book, <cite>101 Robotics Tips and Tricks for Beginners</cite>, for the new teams and teachers I wish someone had written for when I started.</p>
+      <p>Right now I'm moving from Java into TypeScript, React, and Next.js by rebuilding FLOW with real user accounts. I'm homeschooled and expect to graduate in 2027 or 2028. Next, I want to study computer science and engineering, and keep building tools that real people use.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#portfolio{background:var(--alt);border-block:1px solid var(--line)}
+.intro{max-width:62ch;color:var(--soft);margin:0 0 36px}
+.works{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.works>li{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:28px}
+.kind{margin:0 0 6px;font-size:15px;color:var(--soft)}
+.works dl{margin:16px 0 0}
+.works dt{font-weight:600;font-size:15px;margin-top:14px}
+.works dd{margin:2px 0 0}
+.works .num{font:800 34px Archivo,sans-serif;line-height:1;margin:0 0 4px}
+@media(max-width:800px){.works{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="portfolio" aria-labelledby="portfolio-h">
+  <div class="wrap">
+    <h2 id="portfolio-h">Portfolio</h2>
+    <p class="intro">Four pieces of work: two I built, one I wrote, and one I planned. Each shows my role, the problem I started with, and what came out of it.</p>
+    <ul class="works">
+      <li>
+        <p class="kind">Software, MIT summer camp, 2026</p>
+        <h3>FLOW: see where your money actually stands</h3>
+        <dl>
+          <dt>My role</dt>
+          <dd>Co-founder and developer, with my partner Will.</dd>
+          <dt>The problem</dt>
+          <dd>Small business owners keep their numbers in spreadsheets but rarely have time to read them. We wanted someone to upload one file and understand their money in about a minute.</dd>
+          <dt>What I did</dt>
+          <dd>Designed the pipeline in four stages: upload the file, pull structured data out of it, run an AI analysis (Claude on AWS Bedrock), and return charts with a plain-language summary. We tested it on a worked example until the output made sense to someone with no finance background.</dd>
+          <dt>What resulted</dt>
+          <dd>A working tool, presented on time to MIT faculty, a professor, and a corporate sponsor. Next I'm rebuilding it in TypeScript and Next.js with user accounts and secure sign-in.</dd>
+        </dl>
+      </li>
+      <li>
+        <p class="kind">Robotics, 2021 to 2026</p>
+        <h3>Programmer for Circuit Breakers, FTC team 21618</h3>
+        <dl>
+          <dt>My role</dt>
+          <dd>Team programmer for six seasons, working alongside sister teams Nerd Herd and Spare Parts.</dd>
+          <dt>The problem</dt>
+          <dd>Robot code gets tested in front of a full arena with no second try. At one Colorado qualifier, our lift stopped working mid-match and our next match was about thirty minutes away.</dd>
+          <dt>What I did</dt>
+          <dd>Instead of rewriting anything, I pulled the match logs, found a value I had changed by mistake, made one small fix, tested it once on the practice field, and told the drive team exactly what changed.</dd>
+          <dt>What resulted</dt>
+          <dd><p class="num">30 minutes</p>The robot was back on the field and we won that match. Over six seasons the team reached national and international competitions, and I mentored 10 newer members.</dd>
+        </dl>
+      </li>
+      <li>
+        <p class="kind">Writing, writing class final project, 2026</p>
+        <h3><cite>101 Robotics Tips and Tricks for Beginners</cite>, Chapter One</h3>
+        <dl>
+          <dt>My role</dt>
+          <dd>Author.</dd>
+          <dt>The problem</dt>
+          <dd>New robotics teams and the teachers who coach them often start without anyone to explain the basics. I pitched a book for high school and college beginners that draws on my six years on a team.</dd>
+          <dt>What I did</dt>
+          <dd>Wrote Chapter One, "Finding a Supplier and Choosing Your First Design," as the final creative project for my writing class.</dd>
+          <dt>What resulted</dt>
+          <dd>A finished first chapter of the book, and practice explaining technical ideas to readers who know less than I do. The rest of the book is in progress.</dd>
+        </dl>
+      </li>
+      <li>
+        <p class="kind">Business case study, MIT coursework, 2026</p>
+        <h3>High Plains Additive: a 3D metal-printing parts shop</h3>
+        <dl>
+          <dt>My role</dt>
+          <dd>Author of the business plan and financial model. The business is a fictional case study I built for coursework.</dd>
+          <dt>The problem</dt>
+          <dd>Plan a small shop that 3D prints metal parts for out-of-service aircraft, and test whether the numbers hold up: printer loan, filament costs, maintenance, and job pricing.</dd>
+          <dt>What I did</dt>
+          <dd>Built a spreadsheet model, a presentation, a poster, and a brand book, then ran the projection through a bank's AI advisor tool to see what it caught.</dd>
+          <dt>What resulted</dt>
+          <dd>The model became the worked example inside FLOW. The AI review taught me something too: it only analyzed revenue growth and missed the debt coverage numbers, so I learned to check what a tool actually read before trusting its answer.</dd>
+        </dl>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<style>
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.mail{display:inline-block;font:700 clamp(20px,3vw,28px) Archivo,sans-serif;overflow-wrap:anywhere;padding:6px 0}
+#contact p{max-width:52ch}
+@media(max-width:760px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div>
+      <h2 id="contact-h">Contact</h2>
+      <p>I'm open to internships, entry-level developer roles, and conversations with robotics teams or teachers who want help getting started.</p>
+    </div>
+    <div>
+      <p>The best way to reach me is email. I usually reply within two days.</p>
+      <a class="mail" href="mailto:jacobfields28@icloud.com">Email Jacob at jacobfields28@icloud.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--bandink);color:#ececea;padding:28px 0;font-size:15px}
+footer a{color:#ffd95c}
+footer a:focus-visible{outline-color:#ffd95c}
+</style>
+<footer>
+  <div class="wrap">
+    <p>Jacob Fields, Cheyenne, Wyoming. Last updated December 2026. <a href="#landing">Back to the top of the page</a></p>
+  </div>
+</footer>
+</body>
+</html>
